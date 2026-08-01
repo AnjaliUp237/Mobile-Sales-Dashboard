@@ -1,0 +1,18 @@
+# Power BI temporary files
+*.tmp
+*.bak
+*.log
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Python cache (if you ever use Python scripts)
+__pycache__/
+*.pyc
